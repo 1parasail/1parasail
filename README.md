@@ -1,5 +1,5 @@
 ## Hi there 👋
-Currently styuding. All my contact links are in bio
+Currently styuding and working at Dematic as a Software Developer. All my contact links are in bio
 
 ### 📙 Languages and Tools
 
